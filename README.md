@@ -81,7 +81,7 @@ handwriting-diagnosis/
 
 ### 1) WorkBuddy（腾讯）
 
-- 方式 A（推荐）：左侧「专家·技能·连接器」→ 技能 → **添加技能 → 上传技能** → 选本仓库的 **.zip**（如 Release 里的 `handwriting-diagnosis-v1.0.0.zip`）或解压后的文件夹 → 自动安装完成。
+- 方式 A（推荐）：左侧「专家·技能·连接器」→ 技能 → **添加技能 → 上传技能** → 选本仓库的 **.zip**（Release 里的 `handwriting-diagnosis-v1.0.0.zip`）或解压后的文件夹 → 自动安装完成。若 Release 附件还没发布，可先用仓库首页绿色 **Code → Download ZIP** 下载源码包，解压后把 `handwriting-diagnosis-main/` 文件夹改名为 `handwriting-diagnosis` 再上传。
 - 方式 B：放进用户级技能目录：`~/.workbuddy/skills/handwriting-diagnosis/`（Windows：`C:\Users\<你>\.workbuddy\skills\handwriting-diagnosis\`）。这是 WorkBuddy 实际读取的目录（作者本机实测；部分旧文档写 `~/.codebuddy/skills/`，以 `.workbuddy` 为准）。拷目录时**不用带 `.git`**。
 - 上传要求只有两条：包含 `SKILL.md`，且 YAML 头有 `name` 与 `description` —— 本仓库均满足。
 
