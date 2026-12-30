@@ -1,0 +1,6 @@
+numpy>=1.23
+opencv-python>=4.7
+scipy>=1.9
+pillow>=9.0
+pymupdf>=1.23
+matplotlib>=3.5
